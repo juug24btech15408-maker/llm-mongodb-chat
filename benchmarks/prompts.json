@@ -1,0 +1,12 @@
+[
+  {"category":"general knowledge","prompt":"Explain MongoDB in three simple sentences."},
+  {"category":"summarisation","prompt":"Summarise the benefits of a local language model in two sentences."},
+  {"category":"reasoning","prompt":"A train travels 60 km in one hour. How far does it travel in 30 minutes?"},
+  {"category":"coding","prompt":"Write a short Python function that adds two numbers."},
+  {"category":"general knowledge","prompt":"What is the role of FastAPI in a web application?"},
+  {"category":"summarisation","prompt":"In five bullets, explain why Docker is useful."},
+  {"category":"reasoning","prompt":"If a conversation has 10 messages and 3 are deleted, how many remain?"},
+  {"category":"coding","prompt":"Write a Python list of the numbers 1 through 5."},
+  {"category":"general knowledge","prompt":"What does GPU stand for?"},
+  {"category":"multi-turn follow-up","prompt":"First remember that my favourite colour is blue. Then answer: what is my favourite colour?"}
+]
