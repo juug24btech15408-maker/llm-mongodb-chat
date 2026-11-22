@@ -1,0 +1,91 @@
+model,category,prompt,repeat,time_to_first_token_ms,total_latency_ms,tokens_generated,tokens_per_sec,response_length
+llama3.2:1b,general knowledge,Explain MongoDB in three simple sentences.,1,25518.66,26221.6,90,3.43,499
+llama3.2:1b,general knowledge,Explain MongoDB in three simple sentences.,2,2139.67,2849.94,94,32.98,530
+llama3.2:1b,general knowledge,Explain MongoDB in three simple sentences.,3,2149.05,2866.32,100,34.89,556
+llama3.2:1b,summarisation,Summarise the benefits of a local language model in two sentences.,1,2111.8,2607.06,74,28.38,481
+llama3.2:1b,summarisation,Summarise the benefits of a local language model in two sentences.,2,2140.98,2788.49,76,27.25,468
+llama3.2:1b,summarisation,Summarise the benefits of a local language model in two sentences.,3,2132.47,2669.8,56,20.98,353
+llama3.2:1b,reasoning,A train travels 60 km in one hour. How far does it travel in 30 minutes?,1,2140.53,3385.08,169,49.92,590
+llama3.2:1b,reasoning,A train travels 60 km in one hour. How far does it travel in 30 minutes?,2,2143.24,3023.99,110,36.38,385
+llama3.2:1b,reasoning,A train travels 60 km in one hour. How far does it travel in 30 minutes?,3,2135.25,2837.3,93,32.78,325
+llama3.2:1b,coding,Write a short Python function that adds two numbers.,1,2143.47,3771.28,223,59.13,913
+llama3.2:1b,coding,Write a short Python function that adds two numbers.,2,2122.89,4462.22,339,75.97,1379
+llama3.2:1b,coding,Write a short Python function that adds two numbers.,3,2133.07,3546.45,193,54.42,750
+llama3.2:1b,general knowledge,What is the role of FastAPI in a web application?,1,2133.49,5608.83,499,88.97,2606
+llama3.2:1b,general knowledge,What is the role of FastAPI in a web application?,2,2116.94,5365.24,485,90.4,2602
+llama3.2:1b,general knowledge,What is the role of FastAPI in a web application?,3,2165.55,5162.08,437,84.66,2273
+llama3.2:1b,summarisation,"In five bullets, explain why Docker is useful.",1,2147.26,3706.81,218,58.81,1332
+llama3.2:1b,summarisation,"In five bullets, explain why Docker is useful.",2,2134.85,4417.68,319,72.21,1823
+llama3.2:1b,summarisation,"In five bullets, explain why Docker is useful.",3,2152.02,4389.13,302,68.81,1709
+llama3.2:1b,reasoning,"If a conversation has 10 messages and 3 are deleted, how many remain?",1,2117.9,2412.91,44,18.24,188
+llama3.2:1b,reasoning,"If a conversation has 10 messages and 3 are deleted, how many remain?",2,2114.68,2706.4,63,23.28,274
+llama3.2:1b,reasoning,"If a conversation has 10 messages and 3 are deleted, how many remain?",3,2152.26,2879.07,70,24.31,308
+llama3.2:1b,coding,Write a Python list of the numbers 1 through 5.,1,2150.0,2495.98,33,13.22,89
+llama3.2:1b,coding,Write a Python list of the numbers 1 through 5.,2,2097.31,2456.56,33,13.43,89
+llama3.2:1b,coding,Write a Python list of the numbers 1 through 5.,3,2137.19,3491.92,180,51.55,606
+llama3.2:1b,general knowledge,What does GPU stand for?,1,2123.81,2467.36,33,13.37,189
+llama3.2:1b,general knowledge,What does GPU stand for?,2,2133.47,2446.26,29,11.85,176
+llama3.2:1b,general knowledge,What does GPU stand for?,3,2136.88,2511.34,39,15.53,218
+llama3.2:1b,multi-turn follow-up,First remember that my favourite colour is blue. Then answer: what is my favourite colour?,1,2150.18,2445.03,26,10.63,111
+llama3.2:1b,multi-turn follow-up,First remember that my favourite colour is blue. Then answer: what is my favourite colour?,2,2125.01,2554.72,45,17.61,204
+llama3.2:1b,multi-turn follow-up,First remember that my favourite colour is blue. Then answer: what is my favourite colour?,3,2109.55,2460.24,32,13.01,140
+llama3.2:3b,general knowledge,Explain MongoDB in three simple sentences.,1,6904.0,8182.28,89,10.88,460
+llama3.2:3b,general knowledge,Explain MongoDB in three simple sentences.,2,2172.49,3080.51,72,23.37,385
+llama3.2:3b,general knowledge,Explain MongoDB in three simple sentences.,3,2151.78,3227.72,90,27.88,467
+llama3.2:3b,summarisation,Summarise the benefits of a local language model in two sentences.,1,2155.37,3029.91,75,24.75,451
+llama3.2:3b,summarisation,Summarise the benefits of a local language model in two sentences.,2,2154.72,3142.67,88,28.0,496
+llama3.2:3b,summarisation,Summarise the benefits of a local language model in two sentences.,3,2177.57,3047.64,73,23.95,458
+llama3.2:3b,reasoning,A train travels 60 km in one hour. How far does it travel in 30 minutes?,1,2145.36,3181.22,93,29.23,296
+llama3.2:3b,reasoning,A train travels 60 km in one hour. How far does it travel in 30 minutes?,2,2151.88,3510.0,120,34.19,447
+llama3.2:3b,reasoning,A train travels 60 km in one hour. How far does it travel in 30 minutes?,3,2121.44,3488.74,121,34.68,454
+llama3.2:3b,coding,Write a short Python function that adds two numbers.,1,2138.52,2909.14,64,22.0,247
+llama3.2:3b,coding,Write a short Python function that adds two numbers.,2,2165.4,2922.3,58,19.85,226
+llama3.2:3b,coding,Write a short Python function that adds two numbers.,3,2161.94,2835.38,58,20.46,220
+llama3.2:3b,general knowledge,What is the role of FastAPI in a web application?,1,2183.1,9675.65,725,74.93,3266
+llama3.2:3b,general knowledge,What is the role of FastAPI in a web application?,2,2142.27,6521.83,423,64.86,2154
+llama3.2:3b,general knowledge,What is the role of FastAPI in a web application?,3,2155.11,5745.49,337,58.65,1789
+llama3.2:3b,summarisation,"In five bullets, explain why Docker is useful.",1,2163.33,5239.02,295,56.31,1732
+llama3.2:3b,summarisation,"In five bullets, explain why Docker is useful.",2,2144.25,5062.42,282,55.7,1701
+llama3.2:3b,summarisation,"In five bullets, explain why Docker is useful.",3,2144.64,4708.76,242,51.39,1468
+llama3.2:3b,reasoning,"If a conversation has 10 messages and 3 are deleted, how many remain?",1,2148.54,2913.83,66,22.65,285
+llama3.2:3b,reasoning,"If a conversation has 10 messages and 3 are deleted, how many remain?",2,2139.19,2939.88,63,21.43,279
+llama3.2:3b,reasoning,"If a conversation has 10 messages and 3 are deleted, how many remain?",3,2164.3,3033.55,70,23.08,302
+llama3.2:3b,coding,Write a Python list of the numbers 1 through 5.,1,2184.53,2521.48,17,6.74,25
+llama3.2:3b,coding,Write a Python list of the numbers 1 through 5.,2,2174.16,2467.83,17,6.89,25
+llama3.2:3b,coding,Write a Python list of the numbers 1 through 5.,3,2129.11,2634.33,31,11.77,71
+llama3.2:3b,general knowledge,What does GPU stand for?,1,2163.57,3654.82,127,34.75,758
+llama3.2:3b,general knowledge,What does GPU stand for?,2,2135.52,2901.09,59,20.34,355
+llama3.2:3b,general knowledge,What does GPU stand for?,3,2144.62,3041.65,66,21.7,366
+llama3.2:3b,multi-turn follow-up,First remember that my favourite colour is blue. Then answer: what is my favourite colour?,1,2171.08,2542.08,21,8.26,92
+llama3.2:3b,multi-turn follow-up,First remember that my favourite colour is blue. Then answer: what is my favourite colour?,2,2139.99,2355.31,9,3.82,42
+llama3.2:3b,multi-turn follow-up,First remember that my favourite colour is blue. Then answer: what is my favourite colour?,3,2184.6,2533.82,24,9.47,111
+llama3.1:8b,general knowledge,Explain MongoDB in three simple sentences.,1,7476.07,9292.25,84,9.04,428
+llama3.1:8b,general knowledge,Explain MongoDB in three simple sentences.,2,2184.26,4322.6,96,22.21,523
+llama3.1:8b,general knowledge,Explain MongoDB in three simple sentences.,3,2196.36,4514.62,105,23.26,561
+llama3.1:8b,summarisation,Summarise the benefits of a local language model in two sentences.,1,2197.56,3626.05,65,17.93,399
+llama3.1:8b,summarisation,Summarise the benefits of a local language model in two sentences.,2,2183.92,3907.14,80,20.48,452
+llama3.1:8b,summarisation,Summarise the benefits of a local language model in two sentences.,3,2201.24,3949.98,76,19.24,456
+llama3.1:8b,reasoning,A train travels 60 km in one hour. How far does it travel in 30 minutes?,1,2213.71,6425.71,200,31.12,814
+llama3.1:8b,reasoning,A train travels 60 km in one hour. How far does it travel in 30 minutes?,2,2187.91,6969.19,225,32.28,870
+llama3.1:8b,reasoning,A train travels 60 km in one hour. How far does it travel in 30 minutes?,3,2197.05,5218.01,140,26.83,548
+llama3.1:8b,coding,Write a short Python function that adds two numbers.,1,2211.35,5956.61,174,29.21,769
+llama3.1:8b,coding,Write a short Python function that adds two numbers.,2,2196.91,5978.96,177,29.6,705
+llama3.1:8b,coding,Write a short Python function that adds two numbers.,3,2184.5,5936.06,178,29.99,727
+llama3.1:8b,general knowledge,What is the role of FastAPI in a web application?,1,2203.18,13951.57,562,40.28,2733
+llama3.1:8b,general knowledge,What is the role of FastAPI in a web application?,2,2179.38,11428.58,432,37.8,2193
+llama3.1:8b,general knowledge,What is the role of FastAPI in a web application?,3,2153.58,13688.74,539,39.38,2567
+llama3.1:8b,summarisation,"In five bullets, explain why Docker is useful.",1,2238.63,8246.77,277,33.59,1536
+llama3.1:8b,summarisation,"In five bullets, explain why Docker is useful.",2,2168.72,8887.86,308,34.65,1740
+llama3.1:8b,summarisation,"In five bullets, explain why Docker is useful.",3,2176.59,8906.77,311,34.92,1817
+llama3.1:8b,reasoning,"If a conversation has 10 messages and 3 are deleted, how many remain?",1,2247.0,3484.91,49,14.06,194
+llama3.1:8b,reasoning,"If a conversation has 10 messages and 3 are deleted, how many remain?",2,2163.13,3788.37,70,18.48,331
+llama3.1:8b,reasoning,"If a conversation has 10 messages and 3 are deleted, how many remain?",3,2145.77,2984.38,35,11.73,120
+llama3.1:8b,coding,Write a Python list of the numbers 1 through 5.,1,2168.53,4476.98,106,23.68,346
+llama3.1:8b,coding,Write a Python list of the numbers 1 through 5.,2,2170.07,3784.19,72,19.03,241
+llama3.1:8b,coding,Write a Python list of the numbers 1 through 5.,3,2229.91,4734.02,112,23.66,400
+llama3.1:8b,general knowledge,What does GPU stand for?,1,2231.87,5347.6,141,26.37,739
+llama3.1:8b,general knowledge,What does GPU stand for?,2,2200.43,3780.72,68,17.99,382
+llama3.1:8b,general knowledge,What does GPU stand for?,3,2237.45,5032.12,126,25.04,730
+llama3.1:8b,multi-turn follow-up,First remember that my favourite colour is blue. Then answer: what is my favourite colour?,1,2244.45,2562.93,10,3.9,46
+llama3.1:8b,multi-turn follow-up,First remember that my favourite colour is blue. Then answer: what is my favourite colour?,2,2238.96,3207.25,36,11.22,166
+llama3.1:8b,multi-turn follow-up,First remember that my favourite colour is blue. Then answer: what is my favourite colour?,3,2176.31,2495.07,9,3.61,27
