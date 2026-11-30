@@ -1,0 +1,29 @@
+services:
+  mongo:
+    image: mongodb/mongodb-atlas-local:latest
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+  ollama:
+    image: faizan123222/threat-intel-ollama:latest
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+  backend:
+    image: faizan123222/threat-intel-backend:latest
+    ports:
+      - "8000:8000"
+    environment:
+      MONGODB_URI: mongodb://mongo:27017/?directConnection=true
+      OLLAMA_URL: http://ollama:11434
+  frontend:
+    image: faizan123222/threat-intel-frontend:latest
+    ports:
+      - "8501:8501"
+    environment:
+      BACKEND_URL: http://backend:8000
+volumes:
+  mongo_data:
+  ollama_data:

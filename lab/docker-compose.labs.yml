@@ -1,0 +1,20 @@
+services:
+  mongo:
+    image: mongodb/mongodb-atlas-local:latest
+    ports:
+      - "27018:27017"
+    volumes:
+      - labs_mongo:/data/db
+
+  labs:
+    build:
+      context: ..
+      dockerfile: lab/Dockerfile
+    working_dir: /app
+    environment:
+      MONGO_URI: mongodb://mongo:27017/?directConnection=true
+    depends_on:
+      - mongo
+
+volumes:
+  labs_mongo:

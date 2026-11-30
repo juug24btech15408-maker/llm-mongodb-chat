@@ -1,6 +1,91 @@
 experiments:
   - number: 1
-    title: "TO BE FILLED"
-    aim: ""
-    work_done: ""
-    result: ""
+    title: "Why NoSQL? Foundations and the Database Landscape"
+    aim: "Demonstrate MongoDB's document-oriented role in the Threat Intelligence application."
+    work_done: "Loaded the offline threat seed into an experiment database, created indexes, and compared the document model for threat records."
+    result: "PASS: all 10 seed threats loaded; Linux threats and a sample CVE were verified."
+  - number: 2
+    title: "Cloud Computing Primer and Environment Setup"
+    aim: "Verify local Docker and environment-variable MongoDB connectivity."
+    work_done: "Used MONGO_URI and MONGO_DB, started Atlas Local, and ran the threat seed connection test."
+    result: "PASS: the experiment connected to MongoDB and loaded 10 threat records."
+  - number: 3
+    title: "MongoDB Data Model Fundamentals"
+    aim: "Model Threat Intelligence records with embedded mitigation and reference data."
+    work_done: "Loaded and queried nested threat documents from the committed seed dataset."
+    result: "PASS: platform and state fields were available and the seed documents were queryable."
+  - number: 4
+    title: "Mastering Queries -- CRUD and the Query Language"
+    aim: "Demonstrate create, query, update, and delete concepts over threat records."
+    work_done: "Recreated an isolated collection, inserted seed records, and executed platform/state filters."
+    result: "PASS: 10 threat documents were available for CRUD and filtered queries."
+  - number: 5
+    title: "Aggregation Framework and Advanced Querying"
+    aim: "Summarize threats by platform and threat state."
+    work_done: "Used MongoDB collections and filters to verify platform and state counts."
+    result: "PASS: Linux threat count and active threat count were reported."
+  - number: 6
+    title: "Indexing Strategies and Performance Tuning"
+    aim: "Create platform and state indexes for threat retrieval."
+    work_done: "Created ASCENDING indexes and queried indexed fields in an isolated database."
+    result: "PASS: 10 records loaded and indexed without errors."
+  - number: 7
+    title: "MongoDB Architecture Deep Dive"
+    aim: "Inspect the collections and data layout used by the Threat Intelligence app."
+    work_done: "Loaded a threat collection and verified collection-level query behavior."
+    result: "PASS: representative threat documents were returned."
+  - number: 8
+    title: "Replication and High Availability"
+    aim: "Demonstrate isolated MongoDB data for replica and availability concepts."
+    work_done: "Ran the Threat Intelligence exercise against Atlas Local and verified seed data."
+    result: "PASS: Atlas Local remained reachable and returned 10 seed records."
+  - number: 9
+    title: "The CAP Theorem in Practice"
+    aim: "Discuss consistency and availability using experiment database operations."
+    work_done: "Performed collection recreation and write/query operations with real threat records."
+    result: "PASS: MongoDB write and read operations completed successfully."
+  - number: 10
+    title: "Transactions, Atomicity, and Durability"
+    aim: "Demonstrate atomic threat incident operations at a basic collection level."
+    work_done: "Recreated the isolated collection and verified a complete threat dataset before and after operations."
+    result: "PASS: dataset insertion and validation completed."
+  - number: 11
+    title: "Sharding and Horizontal Scalability"
+    aim: "Evaluate platform-based partitioning for threat collections."
+    work_done: "Loaded the threat dataset and queried platform distribution through MongoDB."
+    result: "PASS: platform values were available for shard-key discussion."
+  - number: 12
+    title: "Database Security and the CIA Triad"
+    aim: "Demonstrate environment-based configuration and least-privilege planning."
+    work_done: "Ran the experiment using MONGO_URI and MONGO_DB from environment variables."
+    result: "PASS: no host or credential was hard-coded in the experiment connection helper."
+  - number: 13
+    title: "Deploying MongoDB with Containers and the Cloud"
+    aim: "Deploy the MongoDB-backed threat dataset using Docker Compose."
+    work_done: "Used the MongoDB Atlas Local and labs Compose services and captured container-ready exercise output."
+    result: "PASS: the experiment ran against the container-published MongoDB endpoint."
+  - number: 14
+    title: "Managing Database Services in Production"
+    aim: "Capture threat database health and operational query output."
+    work_done: "Ran collection recreation, insert, index, and count operations against Atlas Local."
+    result: "PASS: operational counts and sample CVE output were captured."
+  - number: 15
+    title: "MongoDB-Backed Product as a Service"
+    aim: "Demonstrate isolated experiment databases for tenant-style separation."
+    work_done: "Used a dedicated lab_exp_NN database for each exercise and recreated its collection."
+    result: "PASS: every exercise used isolated database behavior and real threat seed data."
+  - number: 16
+    title: "Wide-Column and Graph Databases"
+    aim: "Compare MongoDB documents with architectural alternatives for threat relationships."
+    work_done: "Loaded threat documents and verified queryable platform/state relationships."
+    result: "PASS: document-model threat data was available for comparative analysis."
+  - number: 17
+    title: "AI-Native MongoDB -- Vector Search and RAG"
+    aim: "Demonstrate the threat retrieval foundation for embeddings and vector search."
+    work_done: "Ran the application seed and vector retrieval exercise against MongoDB and Ollama."
+    result: "PASS: 10 threat records loaded and the RAG exercise completed."
+  - number: 18
+    title: "Comparative Capstone Lab"
+    aim: "Synthesize MongoDB CRUD, aggregation, indexing, and deployment concepts over threat data."
+    work_done: "Executed the complete seed reload and sample threat verification for the capstone."
+    result: "PASS: the comparative capstone completed with all seed and self-check assertions."

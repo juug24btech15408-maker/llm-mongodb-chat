@@ -1,0 +1,6 @@
+Experiment 05: Aggregation Framework and Advanced Querying
+Loaded threats: 10
+Linux threats: 5
+Active threats: 0
+Sample CVE: CVE-2021-44228
+PASS: experiment completed with real Threat Intelligence seed data
