@@ -1,6 +1,11 @@
+ Container lab-mongo-1 Running 
+ Container lab-labs-run-312ae82749c5 Creating 
+ Container lab-labs-run-312ae82749c5 Created 
 Experiment 18: Comparative Capstone Lab
 Loaded threats: 10
-Linux threats: 5
-Active threats: 0
-Sample CVE: CVE-2021-44228
-PASS: experiment completed with real Threat Intelligence seed data
+Threat count: 10
+{'platform': 'Linux'} count 5 ms 0.553
+{'state': 'Active'} count 0 ms 0.471
+{'severity': 'Critical'} count 6 ms 0.5
+PASS: comparative capstone benchmark
+

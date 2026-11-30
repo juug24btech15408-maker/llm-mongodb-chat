@@ -1,6 +1,11 @@
+ Container lab-mongo-1 Running 
+ Container lab-labs-run-222d59644279 Creating 
+ Container lab-labs-run-222d59644279 Created 
 Experiment 07: MongoDB Architecture Deep Dive
 Loaded threats: 10
-Linux threats: 5
-Active threats: 0
-Sample CVE: CVE-2021-44228
-PASS: experiment completed with real Threat Intelligence seed data
+Database: lab_exp_07
+Collections: ['threats']
+Threat count: 10
+Indexes: {'_id_': {'v': 2, 'key': [('_id', 1)]}}
+PASS: MongoDB architecture inspected
+

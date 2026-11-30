@@ -1,6 +1,9 @@
+ Container lab-mongo-1 Running 
+ Container lab-labs-run-0e19796211df Creating 
+ Container lab-labs-run-0e19796211df Created 
 Experiment 11: Sharding and Horizontal Scalability
 Loaded threats: 10
-Linux threats: 5
-Active threats: 0
-Sample CVE: CVE-2021-44228
-PASS: experiment completed with real Threat Intelligence seed data
+Shard-key candidate: platform {'iOS': 1, 'All': 1, 'Linux': 5, 'Windows': 3}
+Low-cardinality recommendation: pair platform with state or CVE prefix in production
+PASS: shard-key analysis
+

@@ -1,6 +1,9 @@
+ Container lab-mongo-1 Running 
+ Container lab-labs-run-346d5117b29e Creating 
+ Container lab-labs-run-346d5117b29e Created 
 Experiment 08: Replication and High Availability
 Loaded threats: 10
-Linux threats: 5
-Active threats: 0
-Sample CVE: CVE-2021-44228
-PASS: experiment completed with real Threat Intelligence seed data
+Topology setName: 9ddcd96e8299
+Primary/secondary concept checked through Atlas Local replica feature
+PASS: high availability topology check
+

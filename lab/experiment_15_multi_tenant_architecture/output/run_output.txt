@@ -1,6 +1,9 @@
+ Container lab-mongo-1 Running 
+ Container lab-labs-run-5e4148c30659 Creating 
+ Container lab-labs-run-5e4148c30659 Created 
 Experiment 15: MongoDB-Backed Product as a Service
 Loaded threats: 10
-Linux threats: 5
-Active threats: 0
-Sample CVE: CVE-2021-44228
-PASS: experiment completed with real Threat Intelligence seed data
+Student 1 count: 1
+Student 2 count: 1
+PASS: tenant/session isolation
+

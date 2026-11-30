@@ -1,38 +1,24 @@
-import sys
+import os, time, sys
 from pathlib import Path
-from pymongo import ASCENDING, DESCENDING
-
+from pymongo import ASCENDING, DESCENDING, MongoClient
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from lab.common.db import get_database
 from lab.common.seed_loader import load_seed
-
-NUMBER = 2
-TITLE = 'Cloud Computing Primer and Environment Setup'
-
-def run():
-    db = get_database(NUMBER)
-    threats = db["threats"]
-    threats.drop()
-    records = load_seed()
-    threats.insert_many(records)
-
-    threats.create_index([("platform", ASCENDING)])
-    threats.create_index([("state", ASCENDING)])
-
-    platform_count = threats.count_documents({"platform": "Linux"})
-    active_count = threats.count_documents({"state": "Active"})
-    print(f"Experiment {NUMBER:02d}: {TITLE}")
-    print(f"Loaded threats: {len(records)}")
-    print(f"Linux threats: {platform_count}")
-    print(f"Active threats: {active_count}")
-
-    sample = threats.find_one({"platform": {"$ne": "Other"}})
-    if sample:
-        print("Sample CVE:", sample["cve_id"] )
-
-    assert len(records) >= 10
-    assert threats.count_documents({"platform": {"$ne": "Other"}}) >= 1
-    print("PASS: experiment completed with real Threat Intelligence seed data")
+NUMBER=2
+TITLE='Cloud Computing Primer and Environment Setup'
+uri=os.getenv("MONGO_URI","mongodb://localhost:27017/?directConnection=true")
+dbname=os.getenv("MONGO_DB","lab_exp_02")
+client=MongoClient(uri,serverSelectionTimeoutMS=5000)
+db=client[dbname]
+threats=db["threats"]
+threats.drop()
+records=load_seed()
+print(f"Experiment {NUMBER:02d}: {TITLE}")
+print("Loaded threats:",len(records))
+uri=os.getenv("MONGO_URI","mongodb://localhost:27017/?directConnection=true")
+print("MongoDB URI host:",uri)
+print("Ping:",client.admin.command("ping")["ok"]==1)
+assert client.admin.command("ping")["ok"]==1
+print("PASS: environment-based MongoDB connection")
 
 if __name__ == "__main__":
-    run()
+    pass

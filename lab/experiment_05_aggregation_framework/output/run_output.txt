@@ -1,6 +1,8 @@
+ Container lab-mongo-1 Running 
+ Container lab-labs-run-8dfbc2ecd7ae Creating 
+ Container lab-labs-run-8dfbc2ecd7ae Created 
 Experiment 05: Aggregation Framework and Advanced Querying
 Loaded threats: 10
-Linux threats: 5
-Active threats: 0
-Sample CVE: CVE-2021-44228
-PASS: experiment completed with real Threat Intelligence seed data
+Platform/state aggregation: [{'_id': {'platform': 'Linux'}, 'count': 5}, {'_id': {'platform': 'Windows'}, 'count': 3}, {'_id': {'platform': 'iOS'}, 'count': 1}, {'_id': {'platform': 'All'}, 'count': 1}]
+PASS: aggregation framework
+

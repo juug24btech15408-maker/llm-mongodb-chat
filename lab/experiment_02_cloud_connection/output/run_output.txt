@@ -1,6 +1,9 @@
+ Container lab-mongo-1 Running 
+ Container lab-labs-run-e2c1f1fc8312 Creating 
+ Container lab-labs-run-e2c1f1fc8312 Created 
 Experiment 02: Cloud Computing Primer and Environment Setup
 Loaded threats: 10
-Linux threats: 5
-Active threats: 0
-Sample CVE: CVE-2021-44228
-PASS: experiment completed with real Threat Intelligence seed data
+MongoDB URI host: mongodb://mongo:27017/?directConnection=true
+Ping: True
+PASS: environment-based MongoDB connection
+

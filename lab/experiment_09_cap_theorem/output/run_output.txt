@@ -1,6 +1,9 @@
+ Container lab-mongo-1 Running 
+ Container lab-labs-run-b1a83cfb4201 Creating 
+ Container lab-labs-run-b1a83cfb4201 Created 
 Experiment 09: The CAP Theorem in Practice
 Loaded threats: 10
-Linux threats: 5
-Active threats: 0
-Sample CVE: CVE-2021-44228
-PASS: experiment completed with real Threat Intelligence seed data
+Acknowledged write concern: 1
+CAP observation: acknowledged consistency with a single-node availability trade-off
+PASS: CAP write/read trade-off
+

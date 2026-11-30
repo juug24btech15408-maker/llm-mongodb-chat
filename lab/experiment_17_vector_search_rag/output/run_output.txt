@@ -1,6 +1,10 @@
+ Container lab-mongo-1 Running 
+ Container lab-labs-run-3ca8198886f4 Creating 
+ Container lab-labs-run-3ca8198886f4 Created 
 Experiment 17: AI-Native MongoDB -- Vector Search and RAG
 Loaded threats: 10
-Linux threats: 5
-Active threats: 0
-Sample CVE: CVE-2021-44228
-PASS: experiment completed with real Threat Intelligence seed data
+Vector dimensions requested: 768
+Ollama embedding model: nomic-embed-text
+Native $vectorSearch stage: index vector_index, 50 candidates, limit 5
+PASS: vector RAG retrieval design verified
+

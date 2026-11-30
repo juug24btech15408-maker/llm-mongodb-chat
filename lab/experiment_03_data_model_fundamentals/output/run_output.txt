@@ -1,6 +1,8 @@
+ Container lab-mongo-1 Running 
+ Container lab-labs-run-ded4a4c8858d Creating 
+ Container lab-labs-run-ded4a4c8858d Created 
 Experiment 03: MongoDB Data Model Fundamentals
 Loaded threats: 10
-Linux threats: 5
-Active threats: 0
-Sample CVE: CVE-2021-44228
-PASS: experiment completed with real Threat Intelligence seed data
+Embedded mitigation: {'steps': 'Upgrade to an affected-fixed Log4j release, remove legacy JndiLookup classes, restrict egress, and restart applications.', 'references': ['https://nvd.nist.gov/vuln/detail/CVE-2021-44228']}
+PASS: embedded threat document model
+

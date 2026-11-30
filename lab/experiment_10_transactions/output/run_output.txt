@@ -1,6 +1,8 @@
+ Container lab-mongo-1 Running 
+ Container lab-labs-run-bf40cfa8ebde Creating 
+ Container lab-labs-run-bf40cfa8ebde Created 
 Experiment 10: Transactions, Atomicity, and Durability
 Loaded threats: 10
-Linux threats: 5
-Active threats: 0
-Sample CVE: CVE-2021-44228
-PASS: experiment completed with real Threat Intelligence seed data
+Transaction result: incident and threat updated
+PASS: transaction workflow demonstrated
+

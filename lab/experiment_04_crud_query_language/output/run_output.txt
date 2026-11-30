@@ -1,6 +1,8 @@
+ Container lab-mongo-1 Running 
+ Container lab-labs-run-7492fe14f9f8 Creating 
+ Container lab-labs-run-7492fe14f9f8 Created 
 Experiment 04: Mastering Queries -- CRUD and the Query Language
 Loaded threats: 10
-Linux threats: 5
-Active threats: 0
-Sample CVE: CVE-2021-44228
-PASS: experiment completed with real Threat Intelligence seed data
+CRUD find: [{'cve_id': 'CVE-2016-5195', 'platform': 'Linux'}, {'cve_id': 'CVE-2022-0847', 'platform': 'Linux'}, {'cve_id': 'CVE-2021-3156', 'platform': 'Linux'}, {'cve_id': 'CVE-2024-6387', 'platform': 'Linux'}, {'cve_id': 'CVE-2024-3094', 'platform': 'Linux'}]
+PASS: insert, find and update CRUD operations
+

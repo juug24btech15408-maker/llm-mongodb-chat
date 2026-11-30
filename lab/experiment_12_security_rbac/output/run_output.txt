@@ -1,6 +1,10 @@
+ Container lab-mongo-1 Running 
+ Container lab-labs-run-3a30dde42b22 Creating 
+ Container lab-labs-run-3a30dde42b22 Created 
 Experiment 12: Database Security and the CIA Triad
 Loaded threats: 10
-Linux threats: 5
-Active threats: 0
-Sample CVE: CVE-2021-44228
-PASS: experiment completed with real Threat Intelligence seed data
+Credential source: MONGO_URI/MONGO_DB environment variables
+RBAC: analyst read-only, app read-write
+TLS: production reverse proxy/MongoDB TLS
+PASS: security and secret-handling check
+

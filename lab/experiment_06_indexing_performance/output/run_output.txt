@@ -1,6 +1,9 @@
+ Container lab-mongo-1 Running 
+ Container lab-labs-run-12c485bba218 Creating 
+ Container lab-labs-run-12c485bba218 Created 
 Experiment 06: Indexing Strategies and Performance Tuning
 Loaded threats: 10
-Linux threats: 5
-Active threats: 0
-Sample CVE: CVE-2021-44228
-PASS: experiment completed with real Threat Intelligence seed data
+Indexed query rows: 5
+Indexes: {'_id_': {'v': 2, 'key': [('_id', 1)]}, 'platform_1': {'v': 2, 'key': [('platform', 1)]}, 'state_1': {'v': 2, 'key': [('state', 1)]}, 'title_text_description_text': {'v': 2, 'key': [('_fts', 'text'), ('_ftsx', 1)], 'weights': SON([('description', 1), ('title', 1)]), 'default_language': 'english', 'language_override': 'language', 'textIndexVersion': 3}}
+PASS: platform, state and text indexes
+
